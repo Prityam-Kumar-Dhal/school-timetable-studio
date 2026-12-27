@@ -1,0 +1,31 @@
+﻿Teacher Name,Subject,Category,Assigned,XIIA,XIIB,XIA,XIB,XA,XB,IXA,IXB,VIIIA,VIIIB,VIIA,VIIB,VIA,VIB
+Rajendra Dhal,Mathematics,Heavy,"XIIA, XIA, IXA, IXB",0,0,0,0,0,0,7,7,0,0,0,0,0,0
+Anita Sharma,Physics,Heavy,"XIIA, XIA, XA, XB, IXA, IXB",7,0,7,0,0,0,0,0,0,0,0,0,0,0
+Anita Sharma,Physics Lab,Lab,"XIIA, XIA",2,0,2,0,0,0,0,0,0,0,0,0,0,0
+Rajesh Nair,Chemistry,Heavy,"XIIA, XIA, XA, XB, IXA, IXB",7,0,7,0,0,0,0,0,0,0,0,0,0,0
+Rajesh Nair,Chemistry Lab,Lab,"XIIA, XIA",2,0,2,0,0,0,0,0,0,0,0,0,0,0
+Meera Iyer,Computer Science Lab,Lab,"XIIA, XIA",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Kavita Menon,English,Language,"XIIA, XIIB, XIA, XIB",7,7,7,7,0,0,0,0,0,0,0,0,0,0
+Neha Kulkarni,Biology,Standard,"XIIA, XIA, XA, XB, IXA, IXB",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Priya Verma,Geography,Standard,"XIIB, XIB, XA, XB, IXA, IXB",0,9,0,9,0,0,0,0,0,0,0,0,0,0
+Deepak Joshi,History,Standard,"XIIB, XIB, XA, XB, IXA, IXB",0,9,0,9,0,0,0,0,0,0,0,0,0,0
+Smita Roy,Economics,Standard,"XIIB, XIB, XA, XB, IXA, IXB",0,9,0,9,0,0,0,0,0,0,0,0,0,0
+Ramesh Mati,Hindi,Language,"XIIA, XIIB, XIA, XIB, XA, XB",0,0,0,0,2,2,0,0,0,0,0,0,0,0
+Neha kulkarni,Biology Lab,Lab,"XIIA, XIIB, XIA",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Meera Iyer,Computer Science,Standard,"XIIA, XIA, XA, XB, IXA, IXB",0,0,0,0,2,2,2,2,0,0,0,0,0,0
+Om Prakah Sharma,Odia,Language,"XIIA, XIIB, XIA, XIB, XA, XB, IXA",0,0,0,0,6,6,0,0,0,0,0,0,0,0
+Kartik Modi,English 1,Language,"XA, XB, VIIIB, VIIA, VIIB",0,0,0,0,7,7,0,0,0,8,8,8,0,0
+Aruna Sahu,English 2,Language,"IXA, IXB, VIIIA, VIA, VIB",0,0,0,0,0,0,5,5,8,0,0,0,8,8
+Karan Soni,Maths 1,Heavy,"XA, XB, VIA, VIB",0,0,0,0,7,7,0,0,0,0,0,0,6,6
+Krunal Meher,Maths 2,Heavy,"VIIIA, VIIIB, VIIA, VIIB",0,0,0,0,0,0,0,0,6,6,6,6,0,0
+Chakradhar Tripathy,Hindi 1,Language,"IXA, VIIIA, VIA, VIB",0,0,0,0,0,0,0,0,8,0,0,0,8,8
+Bimbasar Mohanty,Hindi 2,Language,"IXB, VIIIB, VIIA, VIIB",0,0,0,0,0,0,0,0,0,8,8,8,0,0
+Sarat Pawar,S.St.,Heavy,"VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,0,0,0,0,5,5,5,5,5,5
+Kiran Vedi,Science,Heavy,"VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,0,0,0,0,6,6,6,6,6,6
+Purna Chandra Das,Odia,Language,"IXB, VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,0,0,0,0,5,5,5,5,4,4
+Kuna Tripathy,Music,Activity/Games,"IXA, IXB, VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,0,0,2,2,2,2,2,2,2,2
+Sudhiranjan Mahapatra,Art,Activity/Games,"XA, XB, IXA, IXB, VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,2,2,2,2,2,2,2,2,2,2
+Subham Dash,Library,Activity/Games,"XIIA, XIIB, XIA, XIB, XA, XB, IXA, IXB, VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Arjun Khumbar,PET Male,Activity/Games,"XIIA, XIIB, XIA, XIB, XA, XB, IXA, IXB",2,2,2,2,2,2,2,2,0,0,0,0,0,0
+Sandhya Singh,PET Female,Activity/Games,"VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,0,0,0,0,2,2,2,2,2,2
+Kesab Pradhan,Computer,Standard,"VIIIA, VIIIB, VIIA, VIIB, VIA, VIB",0,0,0,0,0,0,0,0,2,2,2,2,2,2
