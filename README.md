@@ -4,7 +4,7 @@ A cloud-ready **Python + Streamlit** web application powered by **Google OR-Tool
 
 ## Live Demo
 
-- **Streamlit Community Cloud**: `[Add your deployed Streamlit Community Cloud URL here]`
+- **Streamlit Community Cloud**: `https://school-timetable-studio-ntf67keuzpdynk2ggkzs8o.streamlit.app`
 
 ## Key Features
 
