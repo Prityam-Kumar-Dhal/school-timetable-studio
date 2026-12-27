@@ -72,9 +72,3 @@ pip install -r requirements.txt
 # 3. Launch the Streamlit app
 streamlit run app.py
 ```
-
-## Deploying to Streamlit Community Cloud
-
-1. Push this directory (`app.py`, `solver.py`, `requirements.txt`, `README.md`) to a GitHub repository.
-2. Go to [share.streamlit.io](https://share.streamlit.io), select the repository, branch, and set **Main file path** to `app.py`.
-3. Click **Deploy**, then paste your live URL into the **Live Demo** section above.
