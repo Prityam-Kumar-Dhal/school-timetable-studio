@@ -4,7 +4,7 @@ A cloud-ready **Python + Streamlit** web application powered by **Google OR-Tool
 
 ## Live Demo
 
-- Open App:** [Launch School Timetable Studio](https://school-timetable-studio-ntf67keuzpdynk2ggkzs8o.streamlit.app/)
+- Open App: [Launch School Timetable Studio](https://school-timetable-studio-ntf67keuzpdynk2ggkzs8o.streamlit.app/)
 
 ## Key Features
 
